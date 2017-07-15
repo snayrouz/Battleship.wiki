@@ -27,13 +27,14 @@ The game will include several distinct phases:
 
 The player starts the game by running ruby battleship.rb from within your project directory
 Then they see:
+
 `Welcome to BATTLESHIP`
 
 `Would you like to (p)lay, read the (i)nstructions, or (q)uit?`
 >
-If they enter p or play then they enter the ship layout described below.
-If they enter i or instructions they should be presented with a short explanation of how the game is played.
-If they enter q or quit then the game should exit
+* If they enter `p` or `play` then they enter the ship layout described below.
+* If they enter `i` or `instructions` they should be presented with a short explanation of how the game is played.
+* If they enter `q` or `quit` then the game should exit
 
 **Computer Ship Placement**
 
