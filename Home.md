@@ -86,7 +86,6 @@ Your board will look something like this:
 `. 1 2 3 4`
 `A`
 `B`
-`C`
 `D`
 `===========`
 
