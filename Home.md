@@ -25,6 +25,8 @@ The game will include several distinct phases:
 * Setup SimpleCov to monitor test coverage along the way
 * Start Game Sequence
 
+***
+
 The player starts the game by running ruby battleship.rb from within your project directory
 Then they see:
 
@@ -72,6 +74,8 @@ Player ship positions should be validated according to the same rules listed abo
 
 Once all ships have been placed, the user can enter the main game flow phase.
 
+***
+
 ## **Game Flow (Main Phase)**
 
 During the main game, players take turns firing at one another by selecting positions on the grid to attack.
@@ -88,6 +92,8 @@ Your board will look something like this:
 `B`
 `D`
 `===========`
+
+***
 
 **Player Shot Sequence**
 
@@ -123,6 +129,8 @@ After the player has entered their target, display a short message indicating wh
 
 Finally, prompt the player to end their turn by pressing ENTER.
 
+***
+
 **Computer Shot Sequence**
 
 Once the player has ended their turn, the AI will fire. This follows a similar process, except that instead of prompting for a target, the computer will simply select one at random from the positions that it has not yet fired at (again, not a very sophisticated AI, but good enough for now).
@@ -145,6 +153,8 @@ When either the player or computer win the game…
 Output a sorry or congratulations message
 Output how many shots it took the winner to sink the opponent’s ships
 Output the total time that the game took to play
+
+***
 
 ### Extensions
 
